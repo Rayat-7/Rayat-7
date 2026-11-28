@@ -37,9 +37,6 @@ Research on measuring uncertainty in LLM outputs.
 - **Frontend Developer (Freelance)**, o2no LLC, Apr 2026 – Present
 - **Web Development Intern**, Tekshilpa Solutions Ltd., 2025
 
-## 🏆 Achievements
-
-- **Champion, UIHP IC-6 (UIU Cohort), Oct 2025**: Spendo AI team, BDT 60,000 pre-seed funding
 
 ## 🛠️ Tech Stack
 
